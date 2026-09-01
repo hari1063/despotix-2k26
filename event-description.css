@@ -1,0 +1,1108 @@
+/* =========================================================
+   DESPOTIX 2K26
+   EVENT DESCRIPTION PAGE
+   WOLF THEME
+========================================================= */
+
+
+/* =========================================================
+   ROOT
+========================================================= */
+
+:root {
+
+    --bg:
+        #050608;
+
+    --bg-secondary:
+        #090c11;
+
+    --card:
+        #0d1117;
+
+    --text:
+        #f5f7fa;
+
+    --text-secondary:
+        #a9b0bd;
+
+    --muted:
+        #6e7683;
+
+    --silver:
+        #c3ccd7;
+
+    --border:
+        rgba(255,255,255,0.09);
+
+    --border-light:
+        rgba(255,255,255,0.2);
+
+}
+
+
+/* =========================================================
+   GLOBAL
+========================================================= */
+
+* {
+
+    box-sizing:
+        border-box;
+
+}
+
+
+html {
+
+    scroll-behavior:
+        smooth;
+
+}
+
+
+body {
+
+    margin:
+        0;
+
+    background:
+        var(--bg);
+
+    color:
+        var(--text);
+
+    font-family:
+        "Inter",
+        sans-serif;
+
+}
+
+
+h1,
+h2,
+h3,
+h4 {
+
+    font-family:
+        "Orbitron",
+        sans-serif;
+
+}
+
+
+p {
+
+    color:
+        var(--text-secondary);
+
+    line-height:
+        1.8;
+
+}
+
+
+/* =========================================================
+   NAVBAR
+========================================================= */
+
+.event-nav {
+
+    position:
+        fixed;
+
+    top:
+        0;
+
+    left:
+        0;
+
+    width:
+        100%;
+
+    z-index:
+        1000;
+
+    padding:
+        18px 0;
+
+    background:
+        rgba(5,6,8,0.8);
+
+    backdrop-filter:
+        blur(18px);
+
+    border-bottom:
+        1px solid var(--border);
+
+}
+
+
+.nav-inner {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        space-between;
+
+    gap:
+        20px;
+
+}
+
+
+.event-brand {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    gap:
+        12px;
+
+    color:
+        var(--text);
+
+    text-decoration:
+        none;
+
+    font-family:
+        "Orbitron",
+        sans-serif;
+
+    font-weight:
+        800;
+
+    letter-spacing:
+        1px;
+
+}
+
+
+.event-brand small {
+
+    color:
+        var(--silver);
+
+    font-size:
+        10px;
+
+}
+
+
+.brand-wolf {
+
+    width:
+        40px;
+
+    height:
+        40px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    border:
+        1px solid var(--border-light);
+
+    border-radius:
+        50%;
+
+    background:
+        rgba(255,255,255,0.05);
+
+}
+
+
+.back-button {
+
+    display:
+        inline-flex;
+
+    align-items:
+        center;
+
+    gap:
+        8px;
+
+    color:
+        var(--text-secondary);
+
+    text-decoration:
+        none;
+
+    font-size:
+        13px;
+
+    font-weight:
+        700;
+
+    transition:
+        all 0.3s ease;
+
+}
+
+
+.back-button:hover {
+
+    color:
+        var(--text);
+
+    transform:
+        translateX(-4px);
+
+}
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.event-hero {
+
+    position:
+        relative;
+
+    min-height:
+        560px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    padding:
+        150px 0 90px;
+
+    overflow:
+        hidden;
+
+    background:
+
+        radial-gradient(
+            circle at 80% 45%,
+            rgba(255,255,255,0.08),
+            transparent 32%
+        ),
+
+        linear-gradient(
+            135deg,
+            #030405,
+            #0c1016,
+            #050608
+        );
+
+}
+
+
+.hero-grid {
+
+    position:
+        absolute;
+
+    inset:
+        0;
+
+    background-image:
+
+        linear-gradient(
+            rgba(255,255,255,0.025) 1px,
+            transparent 1px
+        ),
+
+        linear-gradient(
+            90deg,
+            rgba(255,255,255,0.025) 1px,
+            transparent 1px
+        );
+
+    background-size:
+        55px 55px;
+
+    opacity:
+        0.35;
+
+}
+
+
+.wolf-glow {
+
+    position:
+        absolute;
+
+    width:
+        400px;
+
+    height:
+        400px;
+
+    right:
+        -120px;
+
+    top:
+        80px;
+
+    border-radius:
+        50%;
+
+    background:
+        rgba(220,231,242,0.06);
+
+    filter:
+        blur(100px);
+
+}
+
+
+/* =========================================================
+   HERO CONTENT
+========================================================= */
+
+.event-hero-content {
+
+    position:
+        relative;
+
+    z-index:
+        2;
+
+    max-width:
+        900px;
+
+}
+
+
+.event-category {
+
+    display:
+        inline-flex;
+
+    align-items:
+        center;
+
+    gap:
+        8px;
+
+    padding:
+        8px 15px;
+
+    border:
+        1px solid var(--border-light);
+
+    border-radius:
+        999px;
+
+    color:
+        var(--silver);
+
+    background:
+        rgba(255,255,255,0.04);
+
+    font-size:
+        10px;
+
+    font-weight:
+        800;
+
+    letter-spacing:
+        2px;
+
+    margin-bottom:
+        25px;
+
+}
+
+
+.event-category i {
+
+    font-size:
+        15px;
+
+}
+
+
+.event-title {
+
+    font-size:
+        clamp(3rem, 8vw, 6rem);
+
+    line-height:
+        1;
+
+    margin:
+        0 0 15px;
+
+    letter-spacing:
+        -2px;
+
+}
+
+
+.event-title span {
+
+    display:
+        block;
+
+    color:
+        transparent;
+
+    -webkit-text-stroke:
+        1px rgba(255,255,255,0.7);
+
+    font-size:
+        0.48em;
+
+    letter-spacing:
+        1px;
+
+    margin-top:
+        12px;
+
+}
+
+
+.event-short-description {
+
+    max-width:
+        700px;
+
+    font-size:
+        17px;
+
+    margin:
+        25px 0;
+
+}
+
+
+.event-meta-row {
+
+    display:
+        flex;
+
+    flex-wrap:
+        wrap;
+
+    gap:
+        12px;
+
+}
+
+
+.event-meta-item {
+
+    display:
+        inline-flex;
+
+    align-items:
+        center;
+
+    gap:
+        8px;
+
+    padding:
+        10px 15px;
+
+    border:
+        1px solid var(--border);
+
+    border-radius:
+        10px;
+
+    background:
+        rgba(255,255,255,0.025);
+
+    color:
+        var(--text-secondary);
+
+    font-size:
+        12px;
+
+}
+
+
+.event-meta-item i {
+
+    color:
+        var(--silver);
+
+}
+
+
+/* =========================================================
+   DETAILS
+========================================================= */
+
+.event-details {
+
+    padding:
+        90px 0;
+
+    background:
+        var(--bg-secondary);
+
+}
+
+
+.info-card {
+
+    height:
+        100%;
+
+    padding:
+        30px;
+
+    border:
+        1px solid var(--border);
+
+    border-radius:
+        18px;
+
+    background:
+        rgba(255,255,255,0.025);
+
+    transition:
+        all 0.35s ease;
+
+}
+
+
+.info-card:hover {
+
+    transform:
+        translateY(-6px);
+
+    border-color:
+        var(--border-light);
+
+}
+
+
+.info-icon {
+
+    width:
+        55px;
+
+    height:
+        55px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    margin-bottom:
+        20px;
+
+    border:
+        1px solid var(--border-light);
+
+    border-radius:
+        14px;
+
+    font-size:
+        22px;
+
+}
+
+
+.info-card h3 {
+
+    font-size:
+        18px;
+
+    margin-bottom:
+        12px;
+
+}
+
+
+.info-card p {
+
+    font-size:
+        14px;
+
+    margin:
+        0;
+
+}
+
+
+/* =========================================================
+   LIST
+========================================================= */
+
+.event-list {
+
+    list-style:
+        none;
+
+    padding:
+        0;
+
+    margin:
+        0;
+
+}
+
+
+.event-list li {
+
+    position:
+        relative;
+
+    padding:
+        10px 0 10px 27px;
+
+    color:
+        var(--text-secondary);
+
+    font-size:
+        14px;
+
+    border-bottom:
+        1px solid rgba(255,255,255,0.05);
+
+}
+
+
+.event-list li:last-child {
+
+    border-bottom:
+        none;
+
+}
+
+
+.event-list li::before {
+
+    content:
+        "✓";
+
+    position:
+        absolute;
+
+    left:
+        0;
+
+    color:
+        var(--silver);
+
+    font-weight:
+        800;
+
+}
+
+
+/* =========================================================
+   REGISTRATION
+========================================================= */
+
+.event-registration {
+
+    padding:
+        90px 0;
+
+}
+
+
+.registration-box {
+
+    position:
+        relative;
+
+    padding:
+        55px;
+
+    border:
+        1px solid var(--border-light);
+
+    border-radius:
+        25px;
+
+    overflow:
+        hidden;
+
+    background:
+
+        radial-gradient(
+            circle at 85% 50%,
+            rgba(255,255,255,0.07),
+            transparent 35%
+        ),
+
+        #0b0f15;
+
+}
+
+
+.registration-content {
+
+    position:
+        relative;
+
+    z-index:
+        2;
+
+    max-width:
+        650px;
+
+}
+
+
+.section-label {
+
+    display:
+        inline-block;
+
+    color:
+        var(--silver);
+
+    font-size:
+        10px;
+
+    font-weight:
+        800;
+
+    letter-spacing:
+        3px;
+
+    margin-bottom:
+        12px;
+
+}
+
+
+.registration-box h2 {
+
+    font-size:
+        clamp(2rem,5vw,3.5rem);
+
+}
+
+
+.registration-box h2 span {
+
+    color:
+        var(--silver);
+
+}
+
+
+.registration-symbol {
+
+    position:
+        absolute;
+
+    right:
+        8%;
+
+    top:
+        50%;
+
+    transform:
+        translateY(-50%);
+
+    font-size:
+        180px;
+
+    color:
+        rgba(255,255,255,0.05);
+
+}
+
+
+/* =========================================================
+   BUTTON
+========================================================= */
+
+.btn-neon {
+
+    display:
+        inline-flex;
+
+    align-items:
+        center;
+
+    gap:
+        10px;
+
+    border:
+        none;
+
+    border-radius:
+        999px;
+
+    padding:
+        13px 25px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ffffff,
+            #b8c1cc
+        );
+
+    color:
+        #050608;
+
+    font-weight:
+        800;
+
+    transition:
+        all 0.3s ease;
+
+}
+
+
+.btn-neon:hover {
+
+    color:
+        #050608;
+
+    transform:
+        translateY(-3px);
+
+    box-shadow:
+        0 12px 35px rgba(255,255,255,0.15);
+
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.event-footer {
+
+    padding:
+        55px 0 25px;
+
+    background:
+        #030405;
+
+    border-top:
+        1px solid var(--border);
+
+}
+
+
+.footer-inner {
+
+    display:
+        flex;
+
+    justify-content:
+        space-between;
+
+    gap:
+        30px;
+
+}
+
+
+.footer-inner strong {
+
+    font-family:
+        "Orbitron",
+        sans-serif;
+
+}
+
+
+.footer-inner p {
+
+    margin:
+        5px 0;
+
+    font-size:
+        12px;
+
+}
+
+
+.event-footer hr {
+
+    border-color:
+        var(--border);
+
+    margin:
+        30px 0 20px;
+
+}
+
+
+.copyright {
+
+    color:
+        var(--muted);
+
+    font-size:
+        11px;
+
+}
+
+
+/* =========================================================
+   LOADING
+========================================================= */
+
+.loading-state {
+
+    text-align:
+        center;
+
+    padding:
+        100px 0;
+
+}
+
+
+.loading-state .spinner-border {
+
+    width:
+        35px;
+
+    height:
+        35px;
+
+}
+
+
+.loading-state p {
+
+    margin-top:
+        15px;
+
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 767px) {
+
+
+    .event-nav {
+
+        padding:
+            12px 0;
+
+    }
+
+
+    .event-brand {
+
+        font-size:
+            13px;
+
+    }
+
+
+    .brand-wolf {
+
+        width:
+            35px;
+
+        height:
+            35px;
+
+    }
+
+
+    .back-button {
+
+        font-size:
+            11px;
+
+    }
+
+
+    .event-hero {
+
+        min-height:
+            600px;
+
+        padding:
+            130px 0 70px;
+
+    }
+
+
+    .event-title {
+
+        font-size:
+            clamp(2.8rem, 14vw, 4.5rem);
+
+    }
+
+
+    .event-title span {
+
+        font-size:
+            0.4em;
+
+    }
+
+
+    .event-short-description {
+
+        font-size:
+            15px;
+
+    }
+
+
+    .registration-box {
+
+        padding:
+            40px 25px;
+
+    }
+
+
+    .registration-symbol {
+
+        right:
+            -40px;
+
+        bottom:
+            -30px;
+
+        top:
+            auto;
+
+        transform:
+            none;
+
+        font-size:
+            130px;
+
+    }
+
+
+    .footer-inner {
+
+        flex-direction:
+            column;
+
+    }
+
+}
